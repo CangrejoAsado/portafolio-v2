@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kawan Álvarez Nascimento — Portafolio</title>
+<meta name="description" content="Portafolio de Kawan Álvarez Nascimento: comercio, inteligencia artificial y car audio desde Tui (Galicia).">
+<meta name="theme-color" content="#050505">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,700;1,300&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=3">
+</head>
+<body class="is-loading">
+
+<!-- Fondo 3D global (túnel) -->
+<canvas id="bg3d" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<!-- ===== Carga ===== -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__grid"></div>
+  <div class="loader__top mono"><span>KAN®</span><span class="js-scramble" data-text="INICIANDO SISTEMA">INICIANDO SISTEMA</span><span>v2026</span></div>
+  <div class="loader__count"><span class="js-count">0</span><i>%</i></div>
+  <div class="loader__bottom mono"><span>Tui · Galicia</span><div class="loader__bar"><i></i></div><span>Portafolio</span></div>
+</div>
+
+<!-- ===== Cursor ===== -->
+<div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="mono">VER</span></div></div>
+
+<!-- ===== Navegación ===== -->
+<header class="nav">
+  <a href="#inicio" class="nav__logo" data-cursor>KAN<sup>®</sup></a>
+  <nav class="nav__links mono">
+    <a href="#sobre-mi" data-cursor><span data-scramble>Sobre mí</span></a>
+    <a href="#gk-audio" data-cursor><span data-scramble>GK audio</span></a>
+    <a href="#vespera" data-cursor><span data-scramble>Vespera</span></a>
+    <a href="#reconocimientos" data-cursor><span data-scramble>Premios</span></a>
+    <a href="#contacto" class="nav__cta" data-cursor><span data-scramble>Contacto</span></a>
+  </nav>
+  <div class="nav__progress"><i></i></div>
+</header>
+
+<main>
+
+<!-- ===== 00 · Portada ===== -->
+<section class="hero" id="inicio">
+  <div class="hero__stage">
+    <div class="hero__name hero__name--back" data-depth="-18"><span class="split-chars">KAWAN</span></div>
+    <div class="hero__glow" data-depth="10"></div>
+    <figure class="hero__figure" data-depth="12">
+      <img src="img/cut-hero.webp" alt="Kawan Álvarez Nascimento" fetchpriority="high">
+    </figure>
+    <div class="hero__name hero__name--front" data-depth="-30" aria-hidden="true"><span class="split-chars">KAWAN</span></div>
+  </div>
+
+  <div class="hero__hud mono">
+    <div class="hud hud--tl"><span class="hud__k">[01]</span> Álvarez Nascimento</div>
+    <div class="hud hud--tr"><span class="js-clock">00:00:00</span> · Tui, ES</div>
+    <div class="hud hud--bl">
+      <p class="hero__role">Comercio <b>/</b> Inteligencia artificial <b>/</b> Car audio</p>
+      <p class="hero__intro">Estudiante de Comercio y emprendedor. Vendo car audio en la empresa de mi familia y estoy creando <em>Vespera</em>, mi empresa de IA.</p>
+    </div>
+    <a href="#sobre-mi" class="hud hud--br hero__scroll" data-cursor><span>Scroll</span><i></i></a>
+    <div class="hud hud--cross hud--c1">+</div><div class="hud hud--cross hud--c2">+</div>
+  </div>
+</section>
+
+<!-- ===== Cintas ===== -->
+<div class="tapes" aria-hidden="true">
+  <div class="tape tape--orange"><div class="tape__track"><span>COMERCIO ✦ INTELIGENCIA ARTIFICIAL ✦ CAR AUDIO ✦ EMPRENDIMIENTO ✦ </span><span>COMERCIO ✦ INTELIGENCIA ARTIFICIAL ✦ CAR AUDIO ✦ EMPRENDIMIENTO ✦ </span></div></div>
+  <div class="tape tape--dark"><div class="tape__track"><span>VESPERA ✦ GK AUDIO ✦ MARIA ✦ L'OZYRA ✦ INNOVATECH FP ✦ </span><span>VESPERA ✦ GK AUDIO ✦ MARIA ✦ L'OZYRA ✦ INNOVATECH FP ✦ </span></div></div>
+</div>
+
+<!-- ===== 01 · Sobre mí ===== -->
+<section class="about section" id="sobre-mi">
+  <div class="label mono"><span>01</span><b data-scramble>Sobre mí</b></div>
+
+  <p class="about__text split-words">
+    Tengo 19 años, vivo en Tui, en la frontera con Portugal, y me he criado entre dos idiomas. Estudio <em>Comercio</em>, trabajo desde hace más de cuatro años en <em>GK audio</em> y uso la inteligencia artificial para hacer más con menos. Mi objetivo: llevarla a las <em>pequeñas empresas</em>.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><div class="stat__num"><span class="js-counter" data-to="19">0</span></div><div class="stat__lab mono">Años</div></div>
+    <div class="stat"><div class="stat__num">+<span class="js-counter" data-to="4">0</span></div><div class="stat__lab mono">Años en GK audio</div></div>
+    <div class="stat"><div class="stat__num"><span class="js-counter" data-to="3">0</span></div><div class="stat__lab mono">Idiomas</div></div>
+    <div class="stat stat--hot"><div class="stat__num"><span class="js-counter" data-to="3">0</span><sup>ER</sup></div><div class="stat__lab mono">Premio Eduemprende</div></div>
+  </div>
+
+  <div class="about__grid">
+    <div class="panel" data-tilt>
+      <h3 class="mono">// Formación</h3>
+      <ul>
+        <li><b>Ciclo medio de Comercio</b><span>IES Indalecio Pérez Tizón · desde 2025</span></li>
+        <li><b>ESO</b><span>IES San Paio · 2020–2024</span></li>
+        <li><b>ComDix · competencias digitales</b><span>Xunta de Galicia · 2024</span></li>
+      </ul>
+    </div>
+    <div class="panel" data-tilt>
+      <h3 class="mono">// Idiomas</h3>
+      <ul class="langs">
+        <li><b>Español</b><span>Nativo</span><i style="--w:100%"></i></li>
+        <li><b>Portugués (Brasil)</b><span>Nativo</span><i style="--w:100%"></i></li>
+        <li><b>Gallego</b><span>B2</span><i style="--w:72%"></i></li>
+      </ul>
+    </div>
+    <div class="panel" data-tilt>
+      <h3 class="mono">// Herramientas</h3>
+      <div class="tags">
+        <span>Shopify</span><span>WordPress</span><span>Elementor</span><span>Canva</span><span>n8n</span><span>Claude</span><span>Claude Code</span><span>ChatGPT</span><span>Obsidian</span><span>Modelado 3D</span><span>Edición de vídeo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 · GK audio ===== -->
+<section class="gk" id="gk-audio">
+  <div class="gk__pin">
+    <div class="gk__track">
+      <div class="gk__panel gk__intro">
+        <div class="label mono"><span>02</span><b data-scramble>Experiencia</b></div>
+        <h2 class="mega split-chars">GK AUDIO</h2>
+        <p>La empresa de car audio de mi familia: amplificadores, subwoofers, medios, drivers y accesorios con marca propia. Aquí aprendí a vender.</p>
+        <span class="mono gk__hint">Sigue bajando →</span>
+      </div>
+
+      <div class="gk__panel gk__speaker">
+        <canvas id="speaker3d" aria-label="Subwoofer en 3D"></canvas>
+        <div class="gk__eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <span class="mono gk__speaker-lab">SUBWOOFER · RENDER 3D</span>
+      </div>
+
+      <figure class="gk__photo"><img src="img/gk-maletero.jpg" alt="Maletero equipado con altavoces GK audio" loading="lazy"><figcaption class="mono">Instalación GK audio</figcaption></figure>
+
+      <div class="gk__panel gk__steps">
+        <div class="gk__line"><i></i></div>
+        <article class="gk__step"><span class="gk__year">2022</span><h3>Tienda online en Shopify</h3><p>Desarrollo y mantenimiento de la web de la marca. En 2026 la rediseñé entera con una guía de marca propia.</p></article>
+        <article class="gk__step"><span class="gk__year">2023</span><h3>Atención al cliente</h3><p>Asesoro a los clientes y les vendo productos técnicos de sonido.</p></article>
+        <article class="gk__step"><span class="gk__year">2023</span><h3>Diseño gráfico</h3><p>Pegatinas para los altavoces, banners y material de marca.</p></article>
+        <article class="gk__step"><span class="gk__year">2024</span><h3>Modelado 3D</h3><p>Diseño de piezas para los altavoces.</p></article>
+        <article class="gk__step"><span class="gk__year">2025</span><h3>Automatizaciones con IA</h3><p>Aplico la IA al día a día: de la web a los vídeos de marketing.</p></article>
+      </div>
+
+      <figure class="gk__photo"><img src="img/gk-taller.jpg" alt="Taller con altavoces GK audio" loading="lazy"><figcaption class="mono">El taller</figcaption></figure>
+
+      <div class="gk__panel gk__end">
+        <p class="gk__quote">+4 AÑOS<br><em>detrás del mostrador, de la web y del producto.</em></p>
+        <a class="mono link-arrow" href="https://gkaudio.es" target="_blank" rel="noopener" data-cursor>gkaudio.es ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 · Vespera ===== -->
+<section class="vespera section" id="vespera">
+  <canvas id="brain3d" aria-hidden="true"></canvas>
+  <div class="vespera__inner">
+    <div class="label mono"><span>03</span><b data-scramble>Mi empresa</b></div>
+    <h2 class="vespera__title split-chars">VESPERA</h2>
+    <p class="vespera__lead split-words">Inteligencia artificial <em>a medida</em> para pequeñas y medianas empresas, desde Tui. Nació como proyecto de clase y la voy a sacar al mercado real.</p>
+  </div>
+
+  <div class="vespera__grid">
+    <figure class="vespera__photo reveal-clip">
+      <img src="img/n8n-flujo.jpg" alt="Flujo de automatización con agentes de IA en n8n" loading="lazy">
+      <figcaption class="mono">AGENTE_IA.n8n</figcaption>
+      <span class="scanline" aria-hidden="true"></span>
+    </figure>
+    <div class="vespera__facts">
+      <div class="fact panel"><span class="mono">01 · Forma</span><p>Sociedad limitada unipersonal (SLU). Constitución prevista: <em>julio de 2027</em>.</p></div>
+      <div class="fact panel"><span class="mono">02 · Qué ofrece</span><p>Chatbots y agentes de IA en tres planes —Básico, Profesional y Avanzado— y venta e instalación de <em>servidores físicos</em>.</p></div>
+      <div class="fact panel"><span class="mono">03 · Hecho hasta hoy</span><p>Trámites legales, plan económico con dos escenarios, análisis DAFO e identidad de marca.</p></div>
+      <div class="fact panel fact--soon"><span class="mono">04 · Próximamente</span><p>La web de Vespera<span class="blink">_</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 · Reconocimientos ===== -->
+<section class="awards section" id="reconocimientos">
+  <div class="label mono"><span>04</span><b data-scramble>Reconocimientos</b></div>
+
+  <div class="award award--idea">
+    <div class="award__big" aria-hidden="true">3<sup>ER</sup></div>
+    <figure class="award__cut" data-depth="14"><img src="img/cut-premio.webp" alt="Kawan con el trofeo de los Premios Idea 2026" loading="lazy"></figure>
+    <div class="award__text">
+      <span class="chip mono chip--hot">Octubre 2026 · Xunta de Galicia</span>
+      <h3 class="award__title">Premio<br><em>Eduemprende Idea</em></h3>
+      <p>Con <b>MarIA</b>, una inteligencia artificial para el sector pesquero gallego, ganamos el tercer premio en la modalidad de ciclos de grado medio. Un proyecto que hice junto a mi compañero Xacobe Rodríguez.</p>
+      <blockquote>“Ha sido una experiencia muy gratificante y hemos aprendido muchísimo.”</blockquote>
+    </div>
+  </div>
+
+  <div class="award award--innovatech">
+    <div class="award__text">
+      <span class="chip mono">Marzo 2026 · Reto L'Oréal</span>
+      <h3 class="award__title">Finalista<br><em>InnovaTech FP</em></h3>
+      <p>Con <b>L'oZyra</b>, una plataforma de IA para peluquerías, quedamos entre los <b>tres finalistas de Galicia</b> del reto propuesto por L'Oréal. La idea inicial fue mía. Fuimos el primer equipo del instituto en llegar a la final, que se defendía con un <em>elevator pitch</em> de cinco minutos ante un jurado.</p>
+    </div>
+    <div class="cards3d">
+      <figure class="card3d" style="--r:-14deg;--x:-30%;--z:-80px"><img src="img/innovatech-escenario.jpg" alt="Escenario de InnovaTech FP" loading="lazy"></figure>
+      <figure class="card3d" style="--r:10deg;--x:30%;--z:-40px"><img src="img/innovatech-auditorio.jpg" alt="Auditorio de InnovaTech FP" loading="lazy"></figure>
+      <figure class="card3d" style="--r:-2deg;--x:0%;--z:40px"><img src="img/innovatech-photocall-1.jpg" alt="Kawan en el photocall de InnovaTech FP" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 · Proyectos ===== -->
+<section class="projects section" id="proyectos">
+  <div class="label mono"><span>05</span><b data-scramble>Proyectos en equipo</b></div>
+  <div class="projects__grid">
+    <article class="card holo" data-tilt>
+      <div class="card__top mono"><span>A</span><span>IA · SECTOR MARÍTIMO</span></div>
+      <h3>MAR<em>IA</em></h3>
+      <ul>
+        <li>Pesca, marisqueo, acuicultura y lonjas: un sector clave y poco digitalizado.</li>
+        <li>Rutas de pesca, previsión del tiempo, estado del mar y capturas.</li>
+        <li>Agentes de IA con n8n y Claude, con instalación más cuota mensual.</li>
+      </ul>
+      <span class="chip mono chip--hot">3.er premio Eduemprende</span>
+    </article>
+    <article class="card holo" data-tilt>
+      <div class="card__top mono"><span>B</span><span>IA · PELUQUERÍAS · ÁREA COMERCIAL</span></div>
+      <h3>L'O<em>ZYRA</em></h3>
+      <ul>
+        <li>Atiende mensajes y llamadas y gestiona la agenda por WhatsApp y teléfono.</li>
+        <li>Guarda los datos de los clientes en una base de datos para fidelizar.</li>
+        <li>Tres planes, desde 700 € de instalación y 85 € al mes.</li>
+      </ul>
+      <span class="chip mono">Finalista InnovaTech FP</span>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 06 · Cómo trabajo ===== -->
+<section class="process" id="como-trabajo">
+  <div class="process__pin">
+    <div class="label mono"><span>06</span><b data-scramble>Cómo trabajo</b></div>
+    <div class="process__words">
+      <div class="pw"><span class="mono">01</span>ESCUCHAR<small>Entender qué necesita el cliente.</small></div>
+      <div class="pw"><span class="mono">02</span>ANALIZAR<small>Estudiar el mercado y la competencia.</small></div>
+      <div class="pw"><span class="mono">03</span>DISEÑAR<small>Proponer una solución a medida.</small></div>
+      <div class="pw"><span class="mono">04</span>CONSTRUIR<small>Web, marca o automatización con IA.</small></div>
+      <div class="pw"><span class="mono">05</span>MEJORAR<small>Atención y seguimiento.</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 07 · Qué aporto / qué busco ===== -->
+<section class="offer section" id="aporto">
+  <div class="offer__cols">
+    <div>
+      <div class="label mono"><span>07</span><b data-scramble>Qué aporto</b></div>
+      <ol class="offer__list">
+        <li data-cursor><span class="mono">01</span><div><b>Experiencia real en ventas</b><p>Más de cuatro años en un negocio familiar.</p></div></li>
+        <li data-cursor><span class="mono">02</span><div><b>Perfil mixto</b><p>Comercio y tecnología: tiendas online, diseño e IA.</p></div></li>
+        <li data-cursor><span class="mono">03</span><div><b>Trilingüe</b><p>Español, portugués y gallego, en plena frontera entre Galicia y el norte de Portugal.</p></div></li>
+        <li data-cursor><span class="mono">04</span><div><b>Iniciativa</b><p>Proyectos propios premiados y una empresa en preparación.</p></div></li>
+        <li data-cursor><span class="mono">05</span><div><b>Organización</b><p>Me organizo con mis propios sistemas, como un segundo cerebro en Obsidian.</p></div></li>
+      </ol>
+    </div>
+    <div>
+      <div class="label mono"><span>08</span><b data-scramble>Qué busco</b></div>
+      <ol class="offer__list">
+        <li data-cursor><span class="mono">→</span><div><b>Llevar Vespera al mercado</b><p>Y conseguir mis primeros clientes.</p></div></li>
+        <li data-cursor><span class="mono">→</span><div><b>Seguir creciendo</b><p>En venta técnica, comercio electrónico y marketing.</p></div></li>
+        <li data-cursor><span class="mono">→</span><div><b>Colaborar</b><p>Con empresas y personas que quieran modernizarse con IA.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 09 · Fuera del trabajo (carrusel 3D) ===== -->
+<section class="life" id="fuera">
+  <div class="life__pin">
+    <div class="label mono life__label"><span>09</span><b data-scramble>Fuera del trabajo</b></div>
+    <h2 class="life__title">EMPRENDIMIENTO · MOTOR · ECONOMÍA · GIMNASIO · TECNOLOGÍA</h2>
+    <div class="ring">
+      <div class="ring__spin">
+        <figure class="ring__item"><img src="img/cesped.jpg" alt="Kawan tumbado en el césped" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/flores.jpg" alt="Kawan con camisa de flores" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/perro.jpg" alt="Kawan con su perro" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/probador.jpg" alt="Kawan en un probador" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/evento.jpg" alt="Kawan en un evento" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/innovatech-photocall-2.jpg" alt="Kawan en un photocall" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/premio-idea-grupo.jpg" alt="Entrega de los Premios Idea" loading="lazy"></figure>
+        <figure class="ring__item"><img src="img/retrato-rio.jpg" alt="Kawan junto al río" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10 · Contacto ===== -->
+<section class="contact" id="contacto">
+  <div class="contact__marquee" aria-hidden="true"><div class="contact__track"><span>HABLEMOS — HABLEMOS — HABLEMOS — </span><span>HABLEMOS — HABLEMOS — HABLEMOS — </span></div></div>
+  <figure class="contact__cut" data-depth="10"><img src="img/cut-rio.webp" alt="Kawan con los brazos cruzados" loading="lazy"></figure>
+  <div class="contact__box">
+    <div class="label mono"><span>10</span><b data-scramble>Contacto</b></div>
+    <p class="contact__lead">¿Tienes un proyecto, una empresa que quiere modernizarse o una oportunidad? <em>Escríbeme.</em></p>
+    <div class="contact__btns">
+      <a class="btn btn--hot magnetic" href="mailto:Kawan525252@gmail.com" data-cursor><span>Escríbeme ↗</span></a>
+      <a class="btn magnetic" href="https://wa.me/34657031179" target="_blank" rel="noopener" data-cursor><span>WhatsApp ↗</span></a>
+    </div>
+  </div>
+  <footer class="footer mono">
+    <span>© 2026 Kawan Álvarez Nascimento</span>
+    <span>Tui · Pontevedra</span>
+    <a href="#inicio" data-cursor>Volver arriba ↑</a>
+  </footer>
+</section>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/three-scenes.js?v=3"></script>
+<script src="js/main.js?v=3"></script>
+</body>
+</html>
